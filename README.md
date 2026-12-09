@@ -1,6 +1,8 @@
+$utf8 = New-Object System.Text.UTF8Encoding $false
+$readme = @'
 # OficinaX — Controle de Oficina Mecânica
 
-Sistema web de gestão para oficinas mecânicas desenvolvido em **Laravel 12**, focado no controle operacional do dia a dia: clientes, veículos (inclusive veículos cadastrados sem vínculo prévio de cliente), peças/produtos, serviços e ordens de serviço (OS).
+Sistema web de gestão para oficinas mecânicas desenvolvido em **Laravel 12** (PHP 8.2+), focado no controle operacional do dia a dia: clientes, veículos (inclusive veículos cadastrados sem vínculo prévio de cliente), peças/produtos, serviços e ordens de serviço (OS).
 
 ## O que o projeto faz hoje
 
