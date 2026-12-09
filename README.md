@@ -23,7 +23,3 @@ Sistema web de gestão para oficinas mecânicas desenvolvido em **Laravel 12**, 
 ```bash
 git clone [https://github.com/RodrigoTF/OficinaX-Laravel12.git](https://github.com/RodrigoTF/OficinaX-Laravel12.git)
 cd OficinaX-Laravel12
-Agradeço a FATEC Zona Sul por oferecer esta oportunidade em construir este software para a matéria Laboratório de Engenharia de Software.
-
-## Licença
-A estrutura do Oficina Mecânica é um software de código aberto licenciado sob a [licença MIT](/LICENSE).
